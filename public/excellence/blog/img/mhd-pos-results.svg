@@ -1,147 +1,155 @@
-<svg viewBox="0 0 760 278" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:'Segoe UI',Arial,sans-serif;">
-<text x="10" y="14" font-size="9.5" font-weight="700" fill="#002147">A. Genauigkeit mit 95-%-Wilson-CI (N = 7.531)</text>
-<text x="458" y="14" font-size="9.5" font-weight="700" fill="#002147">B. Laufzeit und Genauigkeit (Pareto-Front)</text>
-<line x1="178.0" y1="24" x2="178.0" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="178.0" y="249.0" text-anchor="middle" font-size="8" fill="#475569">89 %</text>
-<line x1="233.6" y1="24" x2="233.6" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="233.6" y="249.0" text-anchor="middle" font-size="8" fill="#475569">90 %</text>
-<line x1="289.1" y1="24" x2="289.1" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="289.1" y="249.0" text-anchor="middle" font-size="8" fill="#475569">91 %</text>
-<line x1="344.7" y1="24" x2="344.7" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="344.7" y="249.0" text-anchor="middle" font-size="8" fill="#475569">92 %</text>
-<line x1="400.2" y1="24" x2="400.2" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
-<text x="400.2" y="249.0" text-anchor="middle" font-size="8" fill="#475569">93 %</text>
-<line x1="238.0" y1="24" x2="238.0" y2="236.0" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,2"/>
-<text x="172" y="37.0" text-anchor="end" font-size="7.8" font-weight="700" fill="#1e293b">gemini-4-carbon-low (c2000)</text>
-<line x1="335.8" y1="34.0" x2="401.9" y2="34.0" stroke="#003d7a" stroke-width="1.5"/>
-<line x1="335.8" y1="31.5" x2="335.8" y2="36.5" stroke="#003d7a" stroke-width="1.2"/>
-<line x1="401.9" y1="31.5" x2="401.9" y2="36.5" stroke="#003d7a" stroke-width="1.2"/>
-<polygon points="370.2,30.0 374.2,34.0 370.2,38.0 366.2,34.0" fill="#003d7a" stroke="#ffffff" stroke-width="0.7"/>
-<text x="405.9" y="36.8" font-size="7.3" font-weight="700" fill="#334155">92,46 %</text>
-<text x="172" y="54.5" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gemini-4-neon-medium (c2000)</text>
-<line x1="319.7" y1="51.5" x2="386.9" y2="51.5" stroke="#003d7a" stroke-width="1.5"/>
-<line x1="319.7" y1="49.0" x2="319.7" y2="54.0" stroke="#003d7a" stroke-width="1.2"/>
-<line x1="386.9" y1="49.0" x2="386.9" y2="54.0" stroke="#003d7a" stroke-width="1.2"/>
-<polygon points="354.7,47.5 358.7,51.5 354.7,55.5 350.7,51.5" fill="#003d7a" stroke="#ffffff" stroke-width="0.7"/>
-<text x="390.9" y="54.3" font-size="7.3" font-weight="400" fill="#334155">92,18 %</text>
-<text x="172" y="72.0" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gemini-4-neon-medium (c200)</text>
-<line x1="314.1" y1="69.0" x2="381.9" y2="69.0" stroke="#003d7a" stroke-width="1.5"/>
-<line x1="314.1" y1="66.5" x2="314.1" y2="71.5" stroke="#003d7a" stroke-width="1.2"/>
-<line x1="381.9" y1="66.5" x2="381.9" y2="71.5" stroke="#003d7a" stroke-width="1.2"/>
-<circle cx="349.7" cy="69.0" r="3.3" fill="#003d7a" stroke="#ffffff" stroke-width="0.7"/>
-<text x="385.9" y="71.8" font-size="7.3" font-weight="400" fill="#334155">92,09 %</text>
-<text x="172" y="89.5" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gemini-4-carbon-low (c200)</text>
-<line x1="309.7" y1="86.5" x2="378.0" y2="86.5" stroke="#003d7a" stroke-width="1.5"/>
-<line x1="309.7" y1="84.0" x2="309.7" y2="89.0" stroke="#003d7a" stroke-width="1.2"/>
-<line x1="378.0" y1="84.0" x2="378.0" y2="89.0" stroke="#003d7a" stroke-width="1.2"/>
-<circle cx="345.2" cy="86.5" r="3.3" fill="#003d7a" stroke="#ffffff" stroke-width="0.7"/>
-<text x="382.0" y="89.3" font-size="7.3" font-weight="400" fill="#334155">92,01 %</text>
-<text x="172" y="107.0" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gpt-6.3-astra (c2000)</text>
-<line x1="301.9" y1="104.0" x2="370.8" y2="104.0" stroke="#0f766e" stroke-width="1.5"/>
-<line x1="301.9" y1="101.5" x2="301.9" y2="106.5" stroke="#0f766e" stroke-width="1.2"/>
-<line x1="370.8" y1="101.5" x2="370.8" y2="106.5" stroke="#0f766e" stroke-width="1.2"/>
-<polygon points="337.4,100.0 341.4,104.0 337.4,108.0 333.4,104.0" fill="#0f766e" stroke="#ffffff" stroke-width="0.7"/>
-<text x="374.8" y="106.8" font-size="7.3" font-weight="400" fill="#334155">91,87 %</text>
-<text x="172" y="124.5" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gemini-4-neon-low (c200)</text>
-<line x1="294.7" y1="121.5" x2="363.6" y2="121.5" stroke="#003d7a" stroke-width="1.5"/>
-<line x1="294.7" y1="119.0" x2="294.7" y2="124.0" stroke="#003d7a" stroke-width="1.2"/>
-<line x1="363.6" y1="119.0" x2="363.6" y2="124.0" stroke="#003d7a" stroke-width="1.2"/>
-<circle cx="330.2" cy="121.5" r="3.3" fill="#003d7a" stroke="#ffffff" stroke-width="0.7"/>
-<text x="367.6" y="124.3" font-size="7.3" font-weight="400" fill="#334155">91,74 %</text>
-<text x="172" y="142.0" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gpt-6.3-astra (c200)</text>
-<line x1="268.6" y1="139.0" x2="339.7" y2="139.0" stroke="#0f766e" stroke-width="1.5"/>
-<line x1="268.6" y1="136.5" x2="268.6" y2="141.5" stroke="#0f766e" stroke-width="1.2"/>
-<line x1="339.7" y1="136.5" x2="339.7" y2="141.5" stroke="#0f766e" stroke-width="1.2"/>
-<circle cx="305.2" cy="139.0" r="3.3" fill="#0f766e" stroke="#ffffff" stroke-width="0.7"/>
-<text x="343.7" y="141.8" font-size="7.3" font-weight="400" fill="#334155">91,29 %</text>
-<text x="172" y="159.5" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">claude-fable-5-2 (c200)</text>
-<line x1="260.8" y1="156.5" x2="332.4" y2="156.5" stroke="#b45309" stroke-width="1.5"/>
-<line x1="260.8" y1="154.0" x2="260.8" y2="159.0" stroke="#b45309" stroke-width="1.2"/>
-<line x1="332.4" y1="154.0" x2="332.4" y2="159.0" stroke="#b45309" stroke-width="1.2"/>
-<circle cx="298.0" cy="156.5" r="3.3" fill="#b45309" stroke="#ffffff" stroke-width="0.7"/>
-<text x="336.4" y="159.3" font-size="7.3" font-weight="400" fill="#334155">91,16 %</text>
-<text x="172" y="177.0" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gpt-6.2-sol (c200)</text>
-<line x1="231.9" y1="174.0" x2="305.2" y2="174.0" stroke="#0f766e" stroke-width="1.5"/>
-<line x1="231.9" y1="171.5" x2="231.9" y2="176.5" stroke="#0f766e" stroke-width="1.2"/>
-<line x1="305.2" y1="171.5" x2="305.2" y2="176.5" stroke="#0f766e" stroke-width="1.2"/>
-<circle cx="269.7" cy="174.0" r="3.3" fill="#0f766e" stroke="#ffffff" stroke-width="0.7"/>
-<text x="309.2" y="176.8" font-size="7.3" font-weight="400" fill="#334155">90,65 %</text>
-<text x="172" y="194.5" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gemini-4-hydrogen-low (c200)</text>
-<line x1="229.7" y1="191.5" x2="303.0" y2="191.5" stroke="#003d7a" stroke-width="1.5"/>
-<line x1="229.7" y1="189.0" x2="229.7" y2="194.0" stroke="#003d7a" stroke-width="1.2"/>
-<line x1="303.0" y1="189.0" x2="303.0" y2="194.0" stroke="#003d7a" stroke-width="1.2"/>
-<circle cx="267.4" cy="191.5" r="3.3" fill="#003d7a" stroke="#ffffff" stroke-width="0.7"/>
-<text x="307.0" y="194.3" font-size="7.3" font-weight="400" fill="#334155">90,61 %</text>
-<text x="172" y="212.0" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">gemini-3.1-pro-preview (März)</text>
-<line x1="199.7" y1="209.0" x2="274.7" y2="209.0" stroke="#64748b" stroke-width="1.5"/>
-<line x1="199.7" y1="206.5" x2="199.7" y2="211.5" stroke="#64748b" stroke-width="1.2"/>
-<line x1="274.7" y1="206.5" x2="274.7" y2="211.5" stroke="#64748b" stroke-width="1.2"/>
-<circle cx="238.0" cy="209.0" r="3.3" fill="#64748b" stroke="#ffffff" stroke-width="0.7"/>
-<text x="278.7" y="211.8" font-size="7.3" font-weight="400" fill="#334155">90,08 %</text>
-<text x="172" y="229.5" text-anchor="end" font-size="7.8" font-weight="400" fill="#1e293b">claude-opus-5-5-high (c200)</text>
-<line x1="194.1" y1="226.5" x2="269.7" y2="226.5" stroke="#b45309" stroke-width="1.5"/>
-<line x1="194.1" y1="224.0" x2="194.1" y2="229.0" stroke="#b45309" stroke-width="1.2"/>
-<line x1="269.7" y1="224.0" x2="269.7" y2="229.0" stroke="#b45309" stroke-width="1.2"/>
-<circle cx="233.0" cy="226.5" r="3.3" fill="#b45309" stroke="#ffffff" stroke-width="0.7"/>
-<text x="273.7" y="229.3" font-size="7.3" font-weight="400" fill="#334155">89,99 %</text>
-<rect x="485" y="28" width="263" height="208" fill="#fafbfd" stroke="#cbd5e1" stroke-width="0.8"/>
-<line x1="485.0" y1="28" x2="485.0" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="485.0" y="247" text-anchor="middle" font-size="7.8" fill="#475569">0m</text>
-<line x1="528.8" y1="28" x2="528.8" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="528.8" y="247" text-anchor="middle" font-size="7.8" fill="#475569">10m</text>
-<line x1="572.7" y1="28" x2="572.7" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="572.7" y="247" text-anchor="middle" font-size="7.8" fill="#475569">20m</text>
-<line x1="616.5" y1="28" x2="616.5" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="616.5" y="247" text-anchor="middle" font-size="7.8" fill="#475569">30m</text>
-<line x1="660.3" y1="28" x2="660.3" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="660.3" y="247" text-anchor="middle" font-size="7.8" fill="#475569">40m</text>
-<line x1="704.2" y1="28" x2="704.2" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="704.2" y="247" text-anchor="middle" font-size="7.8" fill="#475569">50m</text>
-<line x1="748.0" y1="28" x2="748.0" y2="236" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="748.0" y="247" text-anchor="middle" font-size="7.8" fill="#475569">60m</text>
-<line x1="485" y1="216.2" x2="748" y2="216.2" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="480" y="219.0" text-anchor="end" font-size="7.6" fill="#475569">90,0 %</text>
-<line x1="485" y1="183.2" x2="748" y2="183.2" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="480" y="186.0" text-anchor="end" font-size="7.6" fill="#475569">90,5 %</text>
-<line x1="485" y1="150.2" x2="748" y2="150.2" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="480" y="153.0" text-anchor="end" font-size="7.6" fill="#475569">91,0 %</text>
-<line x1="485" y1="117.1" x2="748" y2="117.1" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="480" y="119.9" text-anchor="end" font-size="7.6" fill="#475569">91,5 %</text>
-<line x1="485" y1="84.1" x2="748" y2="84.1" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="480" y="86.9" text-anchor="end" font-size="7.6" fill="#475569">92,0 %</text>
-<line x1="485" y1="51.1" x2="748" y2="51.1" stroke="#e2e8f0" stroke-width="0.7"/>
-<text x="480" y="53.9" text-anchor="end" font-size="7.6" fill="#475569">92,5 %</text>
-<polyline points="524.1,83.5 576.7,72.2 601.9,53.8" fill="none" stroke="#003d7a" stroke-width="1.15" stroke-dasharray="3,2"/>
-<polygon points="601.9,49.55238095238106 606.1,53.75238095238106 601.9,57.95238095238106 597.7,53.75238095238106" fill="#003d7a" stroke="#ffffff" stroke-width="0.8"/>
-<text x="607.9" y="48.8" text-anchor="start" font-size="7.1" fill="#1e293b">carbon-low c2000</text>
-<polygon points="576.7,68.04126984126911 580.9,72.24126984126912 576.7,76.44126984126912 572.5,72.24126984126912" fill="#003d7a" stroke="#ffffff" stroke-width="0.8"/>
-<text x="582.7" y="76.2" text-anchor="start" font-size="7.1" fill="#1e293b">neon-med c2000</text>
-<circle cx="722.0" cy="78.2" r="3.6" fill="#003d7a" stroke="#ffffff" stroke-width="0.8"/>
-<text x="718.0" y="71.2" text-anchor="end" font-size="7.1" fill="#1e293b">neon-med c200</text>
-<circle cx="524.1" cy="83.5" r="3.6" fill="#003d7a" stroke="#ffffff" stroke-width="0.8"/>
-<text x="520.1" y="68.5" text-anchor="start" font-size="7.1" fill="#1e293b">carbon-low c200</text>
-<polygon points="524.1,88.5111111111106 528.3,92.7111111111106 524.1,96.9111111111106 519.9,92.7111111111106" fill="#0f766e" stroke="#ffffff" stroke-width="0.8"/>
-<text x="530.1" y="98.7" text-anchor="start" font-size="7.1" fill="#1e293b">astra c2000</text>
-<circle cx="585.3" cy="101.3" r="3.6" fill="#003d7a" stroke="#ffffff" stroke-width="0.8"/>
-<text x="591.3" y="104.3" text-anchor="start" font-size="7.1" fill="#1e293b">neon-low</text>
-<circle cx="548.3" cy="131.0" r="3.6" fill="#0f766e" stroke="#ffffff" stroke-width="0.8"/>
-<text x="554.3" y="133.0" text-anchor="start" font-size="7.1" fill="#1e293b">astra c200</text>
-<circle cx="558.2" cy="139.6" r="3.6" fill="#b45309" stroke="#ffffff" stroke-width="0.8"/>
-<text x="564.2" y="143.6" text-anchor="start" font-size="7.1" fill="#1e293b">fable-5-2</text>
-<circle cx="643.4" cy="173.3" r="3.6" fill="#0f766e" stroke="#ffffff" stroke-width="0.8"/>
-<text x="638.4" y="167.3" text-anchor="end" font-size="7.1" fill="#1e293b">gpt-6.2-sol</text>
-<circle cx="536.4" cy="175.9" r="3.6" fill="#003d7a" stroke="#ffffff" stroke-width="0.8"/>
-<text x="542.4" y="178.9" text-anchor="start" font-size="7.1" fill="#1e293b">hydrogen-low</text>
-<circle cx="580.1" cy="216.9" r="3.6" fill="#b45309" stroke="#ffffff" stroke-width="0.8"/>
-<text x="586.1" y="219.9" text-anchor="start" font-size="7.1" fill="#1e293b">opus-5-5-high</text>
-<text x="616.5" y="259" text-anchor="middle" font-size="7.8" fill="#475569">Laufzeit (Minuten, 8 Dokumente)</text>
-<circle cx="14" cy="261.5" r="3.2" fill="#003d7a"/>
-<text x="21" y="264" font-size="7.6" fill="#334155">Gemini 4</text>
-<circle cx="72.0" cy="261.5" r="3.2" fill="#0f766e"/>
-<text x="79.0" y="264" font-size="7.6" fill="#334155">OpenAI GPT-6</text>
-<circle cx="148.0" cy="261.5" r="3.2" fill="#b45309"/>
-<text x="155.0" y="264" font-size="7.6" fill="#334155">Anthropic Claude 5</text>
-<circle cx="251.0" cy="261.5" r="3.2" fill="#64748b"/>
-<text x="258.0" y="264" font-size="7.6" fill="#334155">Gemini 3.1 (März 2026)</text>
-<text x="375.5" y="264" font-size="7.5" fill="#475569" font-style="italic">Kreis = 200 Tokens (c200)  |  Raute = Volltext (c2000)</text>
+<svg viewBox="0 0 720 640" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:'Segoe UI',Arial,sans-serif;background:#ffffff;">
+<text x="12" y="22" font-size="13.5" font-weight="700" fill="#002147">A. Genauigkeit mit 95-%-Wilson-Konfidenzintervallen (N = 7.531 Wort-Tokens)</text>
+<line x1="250.0" y1="34.0" x2="250.0" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="250.0" y="318.0" text-anchor="middle" font-size="11" fill="#475569">89 %</text>
+<line x1="344.8" y1="34.0" x2="344.8" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="344.8" y="318.0" text-anchor="middle" font-size="11" fill="#475569">90 %</text>
+<line x1="439.5" y1="34.0" x2="439.5" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="439.5" y="318.0" text-anchor="middle" font-size="11" fill="#475569">91 %</text>
+<line x1="534.3" y1="34.0" x2="534.3" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="534.3" y="318.0" text-anchor="middle" font-size="11" fill="#475569">92 %</text>
+<line x1="629.0" y1="34.0" x2="629.0" y2="302.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="629.0" y="318.0" text-anchor="middle" font-size="11" fill="#475569">93 %</text>
+<line x1="352.3" y1="34.0" x2="352.3" y2="302.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="356.3" y="45.0" font-size="9.5" fill="#64748b">März 2026 (90,08 %)</text>
+<rect x="10" y="38.0" width="700" height="22.0" fill="#f8fafc" opacity="0.65"/>
+<text x="240.0" y="53.0" text-anchor="end" font-size="11.2" font-weight="700" fill="#1e293b">gemini-4-carbon-low (Volltext)</text>
+<line x1="519.1" y1="49.0" x2="631.9" y2="49.0" stroke="#003d7a" stroke-width="2"/>
+<line x1="519.1" y1="45.5" x2="519.1" y2="52.5" stroke="#003d7a" stroke-width="1.6"/>
+<line x1="631.9" y1="45.5" x2="631.9" y2="52.5" stroke="#003d7a" stroke-width="1.6"/>
+<polygon points="577.9,44.0 582.9,49.0 577.9,54.0 572.9,49.0" fill="#003d7a" stroke="#ffffff" stroke-width="1"/>
+<text x="638.9" y="53.0" font-size="10.8" font-weight="700" fill="#334155">92,46 %</text>
+<text x="240.0" y="75.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gemini-4-neon-medium (Volltext)</text>
+<line x1="491.6" y1="71.0" x2="606.3" y2="71.0" stroke="#003d7a" stroke-width="2"/>
+<line x1="491.6" y1="67.5" x2="491.6" y2="74.5" stroke="#003d7a" stroke-width="1.6"/>
+<line x1="606.3" y1="67.5" x2="606.3" y2="74.5" stroke="#003d7a" stroke-width="1.6"/>
+<polygon points="551.3,66.0 556.3,71.0 551.3,76.0 546.3,71.0" fill="#003d7a" stroke="#ffffff" stroke-width="1"/>
+<text x="613.3" y="75.0" font-size="10.8" font-weight="400" fill="#334155">92,18 %</text>
+<rect x="10" y="82.0" width="700" height="22.0" fill="#f8fafc" opacity="0.65"/>
+<text x="240.0" y="97.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gemini-4-neon-medium (200)</text>
+<line x1="482.2" y1="93.0" x2="597.8" y2="93.0" stroke="#003d7a" stroke-width="2"/>
+<line x1="482.2" y1="89.5" x2="482.2" y2="96.5" stroke="#003d7a" stroke-width="1.6"/>
+<line x1="597.8" y1="89.5" x2="597.8" y2="96.5" stroke="#003d7a" stroke-width="1.6"/>
+<circle cx="542.8" cy="93.0" r="4.3" fill="#003d7a" stroke="#ffffff" stroke-width="1"/>
+<text x="604.8" y="97.0" font-size="10.8" font-weight="400" fill="#334155">92,09 %</text>
+<text x="240.0" y="119.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gemini-4-carbon-low (200)</text>
+<line x1="474.6" y1="115.0" x2="591.1" y2="115.0" stroke="#003d7a" stroke-width="2"/>
+<line x1="474.6" y1="111.5" x2="474.6" y2="118.5" stroke="#003d7a" stroke-width="1.6"/>
+<line x1="591.1" y1="111.5" x2="591.1" y2="118.5" stroke="#003d7a" stroke-width="1.6"/>
+<circle cx="535.2" cy="115.0" r="4.3" fill="#003d7a" stroke="#ffffff" stroke-width="1"/>
+<text x="598.1" y="119.0" font-size="10.8" font-weight="400" fill="#334155">92,01 %</text>
+<rect x="10" y="126.0" width="700" height="22.0" fill="#f8fafc" opacity="0.65"/>
+<text x="240.0" y="141.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gpt-6.3-astra (Volltext)</text>
+<line x1="461.3" y1="137.0" x2="578.8" y2="137.0" stroke="#0f766e" stroke-width="2"/>
+<line x1="461.3" y1="133.5" x2="461.3" y2="140.5" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="578.8" y1="133.5" x2="578.8" y2="140.5" stroke="#0f766e" stroke-width="1.6"/>
+<polygon points="522.0,132.0 527.0,137.0 522.0,142.0 517.0,137.0" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
+<text x="585.8" y="141.0" font-size="10.8" font-weight="400" fill="#334155">91,87 %</text>
+<text x="240.0" y="163.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gemini-4-neon-low (200)</text>
+<line x1="449.0" y1="159.0" x2="566.5" y2="159.0" stroke="#003d7a" stroke-width="2"/>
+<line x1="449.0" y1="155.5" x2="449.0" y2="162.5" stroke="#003d7a" stroke-width="1.6"/>
+<line x1="566.5" y1="155.5" x2="566.5" y2="162.5" stroke="#003d7a" stroke-width="1.6"/>
+<circle cx="509.6" cy="159.0" r="4.3" fill="#003d7a" stroke="#ffffff" stroke-width="1"/>
+<text x="573.5" y="163.0" font-size="10.8" font-weight="400" fill="#334155">91,74 %</text>
+<rect x="10" y="170.0" width="700" height="22.0" fill="#f8fafc" opacity="0.65"/>
+<text x="240.0" y="185.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gpt-6.3-astra (200)</text>
+<line x1="404.5" y1="181.0" x2="525.8" y2="181.0" stroke="#0f766e" stroke-width="2"/>
+<line x1="404.5" y1="177.5" x2="404.5" y2="184.5" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="525.8" y1="177.5" x2="525.8" y2="184.5" stroke="#0f766e" stroke-width="1.6"/>
+<circle cx="467.0" cy="181.0" r="4.3" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
+<text x="532.8" y="185.0" font-size="10.8" font-weight="400" fill="#334155">91,29 %</text>
+<text x="240.0" y="207.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">claude-fable-5-2 (200)</text>
+<line x1="391.2" y1="203.0" x2="513.4" y2="203.0" stroke="#b45309" stroke-width="2"/>
+<line x1="391.2" y1="199.5" x2="391.2" y2="206.5" stroke="#b45309" stroke-width="1.6"/>
+<line x1="513.4" y1="199.5" x2="513.4" y2="206.5" stroke="#b45309" stroke-width="1.6"/>
+<circle cx="454.7" cy="203.0" r="4.3" fill="#b45309" stroke="#ffffff" stroke-width="1"/>
+<text x="520.4" y="207.0" font-size="10.8" font-weight="400" fill="#334155">91,16 %</text>
+<rect x="10" y="214.0" width="700" height="22.0" fill="#f8fafc" opacity="0.65"/>
+<text x="240.0" y="229.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gpt-6.2-sol (200)</text>
+<line x1="341.9" y1="225.0" x2="467.0" y2="225.0" stroke="#0f766e" stroke-width="2"/>
+<line x1="341.9" y1="221.5" x2="341.9" y2="228.5" stroke="#0f766e" stroke-width="1.6"/>
+<line x1="467.0" y1="221.5" x2="467.0" y2="228.5" stroke="#0f766e" stroke-width="1.6"/>
+<circle cx="406.4" cy="225.0" r="4.3" fill="#0f766e" stroke="#ffffff" stroke-width="1"/>
+<text x="474.0" y="229.0" font-size="10.8" font-weight="400" fill="#334155">90,65 %</text>
+<text x="240.0" y="251.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gemini-4-hydrogen-low (200)</text>
+<line x1="338.1" y1="247.0" x2="463.2" y2="247.0" stroke="#003d7a" stroke-width="2"/>
+<line x1="338.1" y1="243.5" x2="338.1" y2="250.5" stroke="#003d7a" stroke-width="1.6"/>
+<line x1="463.2" y1="243.5" x2="463.2" y2="250.5" stroke="#003d7a" stroke-width="1.6"/>
+<circle cx="402.6" cy="247.0" r="4.3" fill="#003d7a" stroke="#ffffff" stroke-width="1"/>
+<text x="470.2" y="251.0" font-size="10.8" font-weight="400" fill="#334155">90,61 %</text>
+<rect x="10" y="258.0" width="700" height="22.0" fill="#f8fafc" opacity="0.65"/>
+<text x="240.0" y="273.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">gemini-3.1-pro-preview (März 2026)</text>
+<line x1="287.0" y1="269.0" x2="414.9" y2="269.0" stroke="#64748b" stroke-width="2"/>
+<line x1="287.0" y1="265.5" x2="287.0" y2="272.5" stroke="#64748b" stroke-width="1.6"/>
+<line x1="414.9" y1="265.5" x2="414.9" y2="272.5" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="352.3" cy="269.0" r="4.3" fill="#64748b" stroke="#ffffff" stroke-width="1"/>
+<text x="421.9" y="273.0" font-size="10.8" font-weight="400" fill="#334155">90,08 %</text>
+<text x="240.0" y="295.0" text-anchor="end" font-size="11.2" font-weight="400" fill="#1e293b">claude-opus-5-5-high (200)</text>
+<line x1="277.5" y1="291.0" x2="406.4" y2="291.0" stroke="#b45309" stroke-width="2"/>
+<line x1="277.5" y1="287.5" x2="277.5" y2="294.5" stroke="#b45309" stroke-width="1.6"/>
+<line x1="406.4" y1="287.5" x2="406.4" y2="294.5" stroke="#b45309" stroke-width="1.6"/>
+<circle cx="343.8" cy="291.0" r="4.3" fill="#b45309" stroke="#ffffff" stroke-width="1"/>
+<text x="413.4" y="295.0" font-size="10.8" font-weight="400" fill="#334155">89,99 %</text>
+<line x1="12" y1="334" x2="708" y2="334" stroke="#e2e8f0" stroke-width="1"/>
+<text x="12" y="358" font-size="13.5" font-weight="700" fill="#002147">B. Gemessene Gesamtlaufzeit und Genauigkeit (Pareto-Front)</text>
+<rect x="68.0" y="374.0" width="628.0" height="192.0" fill="#fafbfd" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="68.0" y1="374.0" x2="68.0" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="68.0" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">0 min</text>
+<line x1="172.7" y1="374.0" x2="172.7" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="172.7" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">10 min</text>
+<line x1="277.3" y1="374.0" x2="277.3" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="277.3" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">20 min</text>
+<line x1="382.0" y1="374.0" x2="382.0" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="382.0" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">30 min</text>
+<line x1="486.7" y1="374.0" x2="486.7" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="486.7" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">40 min</text>
+<line x1="591.3" y1="374.0" x2="591.3" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="591.3" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">50 min</text>
+<line x1="696.0" y1="374.0" x2="696.0" y2="566.0" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="696.0" y="582.0" text-anchor="middle" font-size="10.8" fill="#475569">60 min</text>
+<line x1="68.0" y1="552.8" x2="696.0" y2="552.8" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="60.0" y="556.6" text-anchor="end" font-size="10.5" fill="#475569">90,0 %</text>
+<line x1="68.0" y1="519.7" x2="696.0" y2="519.7" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="60.0" y="523.5" text-anchor="end" font-size="10.5" fill="#475569">90,5 %</text>
+<line x1="68.0" y1="486.6" x2="696.0" y2="486.6" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="60.0" y="490.4" text-anchor="end" font-size="10.5" fill="#475569">91,0 %</text>
+<line x1="68.0" y1="453.4" x2="696.0" y2="453.4" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="60.0" y="457.2" text-anchor="end" font-size="10.5" fill="#475569">91,5 %</text>
+<line x1="68.0" y1="420.3" x2="696.0" y2="420.3" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="60.0" y="424.1" text-anchor="end" font-size="10.5" fill="#475569">92,0 %</text>
+<line x1="68.0" y1="387.2" x2="696.0" y2="387.2" stroke="#e2e8f0" stroke-width="0.9"/>
+<text x="60.0" y="391.0" text-anchor="end" font-size="10.5" fill="#475569">92,5 %</text>
+<polyline points="161.5,419.7 286.9,408.4 347.3,389.9" fill="none" stroke="#003d7a" stroke-width="1.6" stroke-dasharray="5,3"/>
+<polygon points="347.3,384.1 353.1,389.9 347.3,395.7 341.5,389.9" fill="#003d7a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="357.3" y="393.9" text-anchor="start" font-size="10.8" font-weight="700" fill="#1e293b">carbon-low (Volltext)</text>
+<polygon points="286.9,402.6 292.7,408.4 286.9,414.2 281.1,408.4" fill="#003d7a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="296.9" y="412.4" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">neon-medium (Volltext)</text>
+<circle cx="633.9" cy="414.4" r="5.0" fill="#003d7a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="623.9" y="418.4" text-anchor="end" font-size="10.8" font-weight="400" fill="#1e293b">neon-medium (200)</text>
+<circle cx="161.5" cy="419.7" r="5.0" fill="#003d7a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="171.5" y="413.7" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">carbon-low (200)</text>
+<polygon points="161.5,423.2 167.3,429.0 161.5,434.8 155.7,429.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.1"/>
+<text x="171.5" y="438.0" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">gpt-6.3-astra (Volltext)</text>
+<circle cx="307.5" cy="437.6" r="5.0" fill="#003d7a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="317.5" y="441.6" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">neon-low (200)</text>
+<circle cx="219.2" cy="467.4" r="5.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.1"/>
+<text x="229.2" y="463.4" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">gpt-6.3-astra (200)</text>
+<circle cx="242.8" cy="476.0" r="5.0" fill="#b45309" stroke="#ffffff" stroke-width="1.1"/>
+<text x="252.8" y="484.0" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">claude-fable-5-2</text>
+<circle cx="446.2" cy="509.7" r="5.0" fill="#0f766e" stroke="#ffffff" stroke-width="1.1"/>
+<text x="456.2" y="513.7" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">gpt-6.2-sol</text>
+<circle cx="190.6" cy="512.4" r="5.0" fill="#003d7a" stroke="#ffffff" stroke-width="1.1"/>
+<text x="200.6" y="516.4" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">hydrogen-low</text>
+<circle cx="295.1" cy="553.4" r="5.0" fill="#b45309" stroke="#ffffff" stroke-width="1.1"/>
+<text x="305.1" y="557.4" text-anchor="start" font-size="10.8" font-weight="400" fill="#1e293b">claude-opus-5-5-high</text>
+<text x="382.0" y="600.0" text-anchor="middle" font-size="11" fill="#475569">Gesamtlaufzeit (Minuten über alle 8 Dokumente, gemessen im Abo-CLI)</text>
+<circle cx="22" cy="618.5" r="4.5" fill="#003d7a"/>
+<text x="32" y="622" font-size="10.8" fill="#334155">Gemini 4</text>
+<circle cx="102" cy="618.5" r="4.5" fill="#0f766e"/>
+<text x="112" y="622" font-size="10.8" fill="#334155">OpenAI GPT-6</text>
+<circle cx="212" cy="618.5" r="4.5" fill="#b45309"/>
+<text x="222" y="622" font-size="10.8" fill="#334155">Anthropic Claude 5</text>
+<circle cx="350" cy="618.5" r="4.5" fill="#64748b"/>
+<text x="360" y="622" font-size="10.8" fill="#334155">Gemini 3.1 (März 2026)</text>
+<text x="514" y="622" font-size="10.5" fill="#475569" font-style="italic">Kreis = 200  |  Raute = Volltext</text>
 </svg>
