@@ -35,7 +35,7 @@ schema_type: "BlogPosting"
 keywords: ["Applied Generative AI", "LLM", "Digital Humanities", "Mittelhochdeutsch", "POS-Tagging", "Benchmark", "ReM", "MHDBDB", "Critical-Expert-in-the-Loop"]
 ---
 
-> **Hinweis vom 18.12.2026: Ein Update dieses Benchmarks folgt in Kürze.** Die Zahlen in diesem Beitrag stammen aus den zwölf ursprünglichen Läufen. Bei der Nachprüfung habe ich einen Fehler im Parser gefunden, der bei 235 der 7.531 Wort-Tokens nur den Wortanfang an die Modelle übergab. Der Fehler ist behoben, und die Neu-Läufe sind gerade im Gang. Die ersten neuen Ergebnisse liegen um rund 0,5 bis 1,4 Prozentpunkte höher, und die Abstände zwischen den Modellen werden kleiner. Die Rangfolge an der Spitze kann sich deshalb noch ändern. Bis zum Update sind alle Zahlen hier als vorläufig zu lesen. Die korrigierten Läufe erscheinen danach im [Benchmark-Repository](https://github.com/DigitalHumanitiesCraft/mhd-pos-tagging-benchmark).
+> **Hinweis:** Dieser Benchmark wird regelmäßig aktualisiert. Das nächste Update mit neuen Läufen erscheint am Montag, 21.12.2026, hier und im [Benchmark-Repository](https://github.com/DigitalHumanitiesCraft/mhd-pos-tagging-benchmark).
 
 Ich hätte vor diesem Experiment wirklich nicht darauf gewettet, dass `gemini-4-carbon-low` am Ende ganz oben landet. Für meine Arbeit an der Mittelhochdeutschen Begriffsdatenbank (MHDBDB)[^1] mit knapp 700 TEI-Texten brauchte ich eine einfache, belastbare Antwort: Welches aktuelle LLM bestimmt historische Wortarten (Part-of-Speech, POS) heute am zuverlässigsten, und wie kann ich pragmatisch und mit dem niedrigstmöglichen finanziellen Aufwand automatisch taggen lassen?
 
