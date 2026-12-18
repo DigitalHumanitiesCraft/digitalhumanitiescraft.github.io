@@ -82,7 +82,7 @@ Bei identischer 200-Token-Chunkgröße belegen alle drei mittleren und großen G
 
 Die eigentliche Überraschung liefert das Pareto-Diagramm in Abbildung 2 rechts: `gemini-4-carbon-low` liegt im `c200`-Modus nur sechs Tokens (0,08 Prozentpunkte) hinter dem deutlich schwereren `gemini-4-neon-medium` (*p* = 0,695, also statistisch gleichauf), führt beim Macro-F1 (0,8868 gegenüber 0,8863) und erledigt alle 42 Chunks in 8 Minuten 56 Sekunden - sechsmal schneller als `gemini-4-neon-medium` (54 Minuten 4 Sekunden). Erst der weitere Schritt hinunter auf `gemini-4-hydrogen-low` kostet deutlich Qualität (-1,39 Prozentpunkte, *p* < 0,000001) und war im Test sogar langsamer (11 Minuten 43 Sekunden).
 
-## Hohes Thinking läuft in Timeouts - ganzer Textkontext hilft
+## Mehr Thinking hilft nicht - ganzer Textkontext schon
 
 In vielen Benchmarks gilt die Faustregel: mehr Reasoning-Tokens, bessere Ergebnisse. Beim diplomatischen mittelhochdeutschen POS-Tagging hat sie enge Grenzen. `gemini-4-neon-medium` liegt bei `c200` zwar 0,35 Prozentpunkte vor `gemini-4-neon-low` (*p* = 0,016), braucht dafür aber mehr als doppelt so lange, und mit hohem Thinking kam keines der beiden getesteten Gemini-4-Modelle über den ersten Text hinaus. Unter dem Standard-Timeout von 300 Sekunden pro 200-Token-Chunk schaffte `gemini-4-neon-high` zwar noch die 94 Tokens des *Bamberger Blutsegens* (`M033`) in 3 Minuten 34 Sekunden (90,43 %), lief dann aber bei `M174` dreimal hintereinander ins Timeout. `gemini-4-carbon-high` scheiterte sogar schon an `M033` (3/3 Timeouts), obwohl ein vier Wörter langer Kontroll-Prompt in 4,9 Sekunden beantwortet wurde. Auch `gemini-4-carbon-medium` kam nach `M033` (90,43 % in 1 Minute 34 Sekunden) nicht an `M174` vorbei.
 
