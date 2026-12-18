@@ -48,7 +48,7 @@ const postsBase = [
     date: '2026-12-18',
     postLang: 'DE' as const,
     color: '#4a7ab8',
-    title: 'Welches Sprachmodell taggt Mittelhochdeutsch am besten?',
+    title: 'Mittelhochdeutsch taggen mit Frontier-LLMs',
     thumb: '/excellence/blog/img/mhd-pos-results.svg',
   },
   {
@@ -142,7 +142,7 @@ const postsText = {
     {
       tag: 'LLM-Benchmark',
       teaser:
-        'Zwölf Durchläufe mit neun Modellkonfigurationen auf 7.531 handannotierten Tokens aus dem Referenzkorpus Mittelhochdeutsch: was Modellwahl, Kontextlänge und Thinking-Tiefe beim POS-Tagging ausmachen.',
+        'Zwölf Benchmark-Läufe mit Gemini 4, GPT-6 und Claude 5 auf 7.531 handannotierten Tokens aus mittelhochdeutschen Handschriften: Lehren zu Modellwahl, Kontextlänge, Thinking-Stufen, Tagset-Konflikten und CLI-Isolation.',
     },
     {
       tag: 'Journalismus & KI',
@@ -198,7 +198,7 @@ const postsText = {
     {
       tag: 'LLM benchmark',
       teaser:
-        'Twelve runs with nine model configurations on 7,531 hand-annotated tokens from the Reference Corpus of Middle High German: how model choice, context length and thinking depth affect POS tagging. In German.',
+        'Twelve benchmark runs with Gemini 4, GPT-6 and Claude 5 on 7,531 hand-annotated tokens from Middle High German manuscripts: lessons on model choice, context length, thinking levels, tagset conflicts and CLI isolation. In German.',
     },
     {
       tag: 'Journalism & AI',

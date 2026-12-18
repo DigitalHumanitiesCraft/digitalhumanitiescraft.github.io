@@ -1,6 +1,6 @@
-<svg viewBox="0 0 760 278" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:'Segoe UI',Arial,sans-serif;">
-<text x="10" y="14" font-size="9.5" font-weight="700" fill="#002147">A. Accuracy mit 95 %-Wilson-KI (N = 7.531)</text>
-<text x="458" y="14" font-size="9.5" font-weight="700" fill="#002147">B. Laufzeit und Accuracy (Pareto-Front)</text>
+<svg viewBox="0 0 760 278" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;font-family:'Segoe UI',Arial,sans-serif;">
+<text x="10" y="14" font-size="9.5" font-weight="700" fill="#002147">A. Genauigkeit mit 95-%-Wilson-CI (N = 7.531)</text>
+<text x="458" y="14" font-size="9.5" font-weight="700" fill="#002147">B. Laufzeit und Genauigkeit (Pareto-Front)</text>
 <line x1="178.0" y1="24" x2="178.0" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
 <text x="178.0" y="249.0" text-anchor="middle" font-size="8" fill="#475569">89 %</text>
 <line x1="233.6" y1="24" x2="233.6" y2="236.0" stroke="#e2e8f0" stroke-width="0.8"/>
@@ -143,5 +143,5 @@
 <text x="155.0" y="264" font-size="7.6" fill="#334155">Anthropic Claude 5</text>
 <circle cx="251.0" cy="261.5" r="3.2" fill="#64748b"/>
 <text x="258.0" y="264" font-size="7.6" fill="#334155">Gemini 3.1 (März 2026)</text>
-<text x="375.5" y="264" font-size="7.5" fill="#475569" font-style="italic">Kreis = c200  |  Raute = c2000 (Volltext)</text>
+<text x="375.5" y="264" font-size="7.5" fill="#475569" font-style="italic">Kreis = 200 Tokens (c200)  |  Raute = Volltext (c2000)</text>
 </svg>
