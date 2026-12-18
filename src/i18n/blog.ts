@@ -44,6 +44,14 @@ const t = {
 
 const postsBase = [
   {
+    url: '/excellence/blog/MHD-POS-Benchmark/',
+    date: '2026-12-18',
+    postLang: 'DE' as const,
+    color: '#4a7ab8',
+    title: 'Welches Sprachmodell taggt Mittelhochdeutsch am besten?',
+    thumb: '/excellence/blog/img/mhd-pos-results.svg',
+  },
+  {
     url: '/excellence/blog/KI-Typen-Journalismus-Bias/',
     date: '2026-06-15',
     postLang: 'DE' as const,
@@ -132,6 +140,11 @@ const postsBase = [
 const postsText = {
   de: [
     {
+      tag: 'LLM-Benchmark',
+      teaser:
+        'Zwölf Durchläufe mit neun Modellkonfigurationen auf 7.531 handannotierten Tokens aus dem Referenzkorpus Mittelhochdeutsch: was Modellwahl, Kontextlänge und Thinking-Tiefe beim POS-Tagging ausmachen.',
+    },
+    {
       tag: 'Journalismus & KI',
       teaser:
         'Regelbasierte Automatisierung, ML-Prognosen und generative KI tragen Bias an verschiedenen Stellen: eine Ordnung an Beispielen aus dem österreichischen Journalismus, und warum Redaktionen Feminist AI Literacies brauchen.',
@@ -182,6 +195,11 @@ const postsText = {
     },
   ],
   en: [
+    {
+      tag: 'LLM benchmark',
+      teaser:
+        'Twelve runs with nine model configurations on 7,531 hand-annotated tokens from the Reference Corpus of Middle High German: how model choice, context length and thinking depth affect POS tagging. In German.',
+    },
     {
       tag: 'Journalism & AI',
       teaser:
