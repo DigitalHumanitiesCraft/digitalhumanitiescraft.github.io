@@ -44,6 +44,15 @@ const t = {
 
 const postsBase = [
   {
+    url: '/excellence/blog/MHD-POS-Benchmark/',
+    date: '2026-12-18',
+    postLang: 'DE' as const,
+    color: '#4a7ab8',
+    title: 'Mittelhochdeutsch taggen mit Frontier-LLMs (in Überarbeitung)',
+    thumb: null,
+    hideOnHome: true,
+  },
+  {
     url: '/excellence/blog/KI-Typen-Journalismus-Bias/',
     date: '2026-06-15',
     postLang: 'DE' as const,
@@ -132,6 +141,11 @@ const postsBase = [
 const postsText = {
   de: [
     {
+      tag: 'In Überarbeitung',
+      teaser:
+        'Dieser Benchmark-Beitrag wird gerade auf Basis neuer, bereinigter Messläufe überarbeitet und erscheint in Kürze wieder vollständig unter dieser Adresse.',
+    },
+    {
       tag: 'Journalismus & KI',
       teaser:
         'Regelbasierte Automatisierung, ML-Prognosen und generative KI tragen Bias an verschiedenen Stellen: eine Ordnung an Beispielen aus dem österreichischen Journalismus, und warum Redaktionen Feminist AI Literacies brauchen.',
@@ -182,6 +196,11 @@ const postsText = {
     },
   ],
   en: [
+    {
+      tag: 'Under revision',
+      teaser:
+        'This benchmark post is currently being revised based on fresh, corrected evaluation runs and will return in full at this URL shortly. In German.',
+    },
     {
       tag: 'Journalism & AI',
       teaser:
