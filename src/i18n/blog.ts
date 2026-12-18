@@ -48,9 +48,8 @@ const postsBase = [
     date: '2026-12-18',
     postLang: 'DE' as const,
     color: '#4a7ab8',
-    title: 'Mittelhochdeutsch taggen mit Frontier-LLMs (in Überarbeitung)',
-    thumb: null,
-    hideOnHome: true,
+    title: 'Mittelhochdeutsch taggen mit Frontier-LLMs',
+    thumb: '/excellence/blog/img/mhd-pos-results.svg',
   },
   {
     url: '/excellence/blog/KI-Typen-Journalismus-Bias/',
@@ -141,9 +140,9 @@ const postsBase = [
 const postsText = {
   de: [
     {
-      tag: 'In Überarbeitung',
+      tag: 'LLM-Benchmark',
       teaser:
-        'Dieser Benchmark-Beitrag wird gerade auf Basis neuer, bereinigter Messläufe überarbeitet und erscheint in Kürze wieder vollständig unter dieser Adresse.',
+        'Zwölf Benchmark-Läufe mit Gemini 4, GPT-6 und Claude 5 auf 7.531 handannotierten Tokens aus mittelhochdeutschen Handschriften: Lehren zu Modellwahl, Kontextlänge, Thinking-Stufen, Tagset-Konflikten und CLI-Isolation.',
     },
     {
       tag: 'Journalismus & KI',
@@ -197,9 +196,9 @@ const postsText = {
   ],
   en: [
     {
-      tag: 'Under revision',
+      tag: 'LLM benchmark',
       teaser:
-        'This benchmark post is currently being revised based on fresh, corrected evaluation runs and will return in full at this URL shortly. In German.',
+        'Twelve benchmark runs with Gemini 4, GPT-6 and Claude 5 on 7,531 hand-annotated tokens from Middle High German manuscripts: lessons on model choice, context length, thinking levels, tagset conflicts and CLI isolation. In German.',
     },
     {
       tag: 'Journalism & AI',
