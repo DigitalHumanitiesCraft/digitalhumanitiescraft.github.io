@@ -1,6 +1,7 @@
 // Kanal-Videos zur Buildzeit aus dem YouTube-RSS-Feed (kein API-Key nötig).
 // Robustheit (2026-07-09, nach realem Feed-Ausfall mit 404): zwei Feed-Varianten mit Retries,
 // bei Erfolg wird videos-cache.json aktualisiert, bei Ausfall springt der Cache ein.
+// Seit 2026-12-18 wachsende Pausen, weil der Feed zeitweise nur einzelne Abrufe mit 503 ablehnt.
 // Grenze: Der Feed liefert nur die ~15 neuesten Videos.
 
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -25,6 +26,11 @@ const FEED_URLS = [
   `https://www.youtube.com/feeds/videos.xml?playlist_id=UU${CHANNEL_ID.slice(2)}`,
 ];
 
+// Pausen zwischen den Versuchen, zusammen 60 Sekunden bei 8 Versuchen. Im Dev-Server nur eine
+// kurze, damit die Seite offline nicht eine Minute hängt.
+const RETRY_PAUSES_MS = import.meta.env.DEV ? [1000] : [1000, 2000, 4000, 8000, 15000, 15000, 15000];
+const FEED_TIMEOUT_MS = 10000;
+
 // Annahme: Build läuft im Projekt-Root (npm run build); import.meta.url wäre nach dem Bundling unzuverlässig
 const CACHE_PATH = join(process.cwd(), 'src/lib/videos-cache.json');
 
@@ -38,37 +44,40 @@ function decodeEntities(s: string): string {
 }
 
 async function fetchFeed(url: string): Promise<ChannelVideo[]> {
-  const res = await fetch(url);
+  const res = await fetch(url, { signal: AbortSignal.timeout(FEED_TIMEOUT_MS) });
   if (!res.ok) throw new Error(`Feed antwortet mit HTTP ${res.status}`);
   const xml = await res.text();
   const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)];
-  return entries
+  const videos = entries
     .map(([, e]) => ({
       id: e.match(/<yt:videoId>([^<]+)<\/yt:videoId>/)?.[1] ?? '',
       title: decodeEntities(e.match(/<title>([^<]*)<\/title>/)?.[1] ?? ''),
       published: e.match(/<published>([^<]+)<\/published>/)?.[1] ?? '',
     }))
     .filter((v) => v.id && v.title && v.published);
+  if (videos.length === 0) throw new Error('Feed enthält keine Videos');
+  return videos;
 }
 
 async function load(): Promise<ChannelVideo[]> {
-  for (const url of FEED_URLS) {
-    for (let attempt = 1; attempt <= 2; attempt++) {
+  const attempts = RETRY_PAUSES_MS.length + 1;
+  let lastError: unknown;
+  for (let i = 0; i < attempts; i++) {
+    if (i > 0) await new Promise((r) => setTimeout(r, RETRY_PAUSES_MS[i - 1]));
+    try {
+      const videos = await fetchFeed(FEED_URLS[i % FEED_URLS.length]);
       try {
-        const videos = await fetchFeed(url);
-        if (videos.length > 0) {
-          try {
-            writeFileSync(CACHE_PATH, JSON.stringify(videos, null, 2) + '\n');
-          } catch {
-            // Cache-Schreiben ist Komfort, kein Build-Blocker
-          }
-          return videos;
-        }
+        writeFileSync(CACHE_PATH, JSON.stringify(videos, null, 2) + '\n');
       } catch {
-        await new Promise((r) => setTimeout(r, 1000));
+        // Cache-Schreiben ist Komfort, kein Build-Blocker
       }
+      if (i > 0) console.log(`[videos] YouTube-Feed beim Versuch ${i + 1} von ${attempts} erreicht`);
+      return videos;
+    } catch (error) {
+      lastError = error;
     }
   }
+  console.warn(`[videos] ${attempts} Versuche gescheitert, zuletzt: ${lastError}`);
 
   try {
     const cached: ChannelVideo[] = JSON.parse(readFileSync(CACHE_PATH, 'utf8'));
