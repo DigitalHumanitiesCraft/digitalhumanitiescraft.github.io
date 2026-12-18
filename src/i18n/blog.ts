@@ -44,14 +44,6 @@ const t = {
 
 const postsBase = [
   {
-    url: '/excellence/blog/MHD-POS-Benchmark/',
-    date: '2026-12-18',
-    postLang: 'DE' as const,
-    color: '#4a7ab8',
-    title: 'Mittelhochdeutsch taggen mit Frontier-LLMs',
-    thumb: '/excellence/blog/img/mhd-pos-results.svg',
-  },
-  {
     url: '/excellence/blog/KI-Typen-Journalismus-Bias/',
     date: '2026-06-15',
     postLang: 'DE' as const,
@@ -140,11 +132,6 @@ const postsBase = [
 const postsText = {
   de: [
     {
-      tag: 'LLM-Benchmark',
-      teaser:
-        'Zwölf Benchmark-Läufe mit Gemini 4, GPT-6 und Claude 5 auf 7.531 handannotierten Tokens aus mittelhochdeutschen Handschriften: Lehren zu Modellwahl, Kontextlänge, Thinking-Stufen, Tagset-Konflikten und CLI-Isolation.',
-    },
-    {
       tag: 'Journalismus & KI',
       teaser:
         'Regelbasierte Automatisierung, ML-Prognosen und generative KI tragen Bias an verschiedenen Stellen: eine Ordnung an Beispielen aus dem österreichischen Journalismus, und warum Redaktionen Feminist AI Literacies brauchen.',
@@ -195,11 +182,6 @@ const postsText = {
     },
   ],
   en: [
-    {
-      tag: 'LLM benchmark',
-      teaser:
-        'Twelve benchmark runs with Gemini 4, GPT-6 and Claude 5 on 7,531 hand-annotated tokens from Middle High German manuscripts: lessons on model choice, context length, thinking levels, tagset conflicts and CLI isolation. In German.',
-    },
     {
       tag: 'Journalism & AI',
       teaser:
