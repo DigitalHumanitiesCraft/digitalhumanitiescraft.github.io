@@ -142,7 +142,7 @@ const postsText = {
     {
       tag: 'LLM-Benchmark',
       teaser:
-        'Zwölf Benchmark-Läufe mit Gemini 4, GPT-6 und Claude 5 auf 7.531 handannotierten Tokens aus mittelhochdeutschen Handschriften: Lehren zu Modellwahl, Kontextlänge, Thinking-Stufen, Tagset-Konflikten und Harness-Isolation.',
+        'Benchmark mit Gemini 4, GPT-6, Claude 5 und einem lokalen Modell auf 7.531 handannotierten Wort-Tokens aus mittelhochdeutschen Handschriften: Lehren zu Modellwahl, Lauf-zu-Lauf-Streuung, Kontextlänge, Tagset-Konflikten und Harness-Isolation.',
     },
     {
       tag: 'Journalismus & KI',
@@ -198,7 +198,7 @@ const postsText = {
     {
       tag: 'LLM benchmark',
       teaser:
-        'Twelve benchmark runs with Gemini 4, GPT-6 and Claude 5 on 7,531 hand-annotated tokens from Middle High German manuscripts: lessons on model choice, context length, thinking levels, tagset conflicts and harness isolation. In German.',
+        'Benchmark with Gemini 4, GPT-6, Claude 5 and a local model on 7,531 hand-annotated tokens from Middle High German manuscripts: lessons on model choice, run-to-run variance, context length, tagset conflicts and harness isolation. In German.',
     },
     {
       tag: 'Journalism & AI',

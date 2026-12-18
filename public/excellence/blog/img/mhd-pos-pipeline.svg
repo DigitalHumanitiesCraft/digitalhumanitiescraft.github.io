@@ -30,7 +30,7 @@
 
 <!-- Row 2: Boxes 4, 5 centered -->
 <rect x="116" y="137" width="240" height="86" rx="6" fill="#eff6ff" stroke="#002147" stroke-width="1.8"/>
-<text x="236" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#002147" letter-spacing="0.5">4. CLI-AUFRUFE</text>
+<text x="236" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#002147" letter-spacing="0.5">4. AGENTIC HARNESSES</text>
 <text x="236" y="182" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Leeres Verz. + Presets</text>
 <text x="236" y="204" text-anchor="middle" font-size="11.5" fill="#475569">voll isoliert nur Claude Code</text>
 
