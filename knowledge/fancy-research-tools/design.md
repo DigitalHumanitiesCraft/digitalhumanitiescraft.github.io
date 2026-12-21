@@ -6,7 +6,7 @@ project:
 status: draft
 language: en
 created: 2026-10-01
-updated: 2026-11-11
+updated: 2026-12-21
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Opus 5.5)
 method:
@@ -77,6 +77,6 @@ No generated image is on the page since 2026-11-10 ([ADR-020](specification.md#a
 
 The section on this page in `CLAUDE.md` at the root of the site repository applies this document through these rules.
 
-- No eyebrows, no decorative counters, no standing explanatory prose, also where a model such as dhcraft.org uses them ([ADR-006](specification.md#adr-006-house-rules-over-the-dhcraftorg-pattern)). The one sentence that opens `#methoden` is the single exception ([ADR-018](specification.md#adr-018-page-renamed-to-tools-and-workflows)).
+- No eyebrows, no decorative counters, no standing explanatory prose, also where a model such as dhcraft.org uses them ([ADR-006](specification.md#adr-006-house-rules-over-the-dhcraftorg-pattern)). The introductions to `#methoden` and `#crafter` explain how teams develop and reuse tools. The Crafter section uses the existing offer grid and method card layout without figures. It links to `#m-pt` and distinguishes the template from the live example.
 - Colours come from site tokens or the local tokens on `main.fancy`. A new token goes to the page root unless the site needs it too.
 - No runtime CDN, no analytics and no third-party request in the page content.

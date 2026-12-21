@@ -6,7 +6,7 @@ project:
 status: draft
 language: en
 created: 2026-10-01
-updated: 2026-11-11
+updated: 2026-12-21
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Opus 5.5)
 method:
@@ -58,6 +58,14 @@ The anchor is the fragment identifier on the page. The licence column names what
 | Stefan-Zweig-Bibliographie (Klawiter-Rescue) | `#t-klawiter` | Bestand gesichert | https://chpollin.github.io/klawiter-rescue/ | https://github.com/chpollin/klawiter-rescue | MIT, documentation and data CC BY 4.0 | https://github.com/chpollin/klawiter-rescue/blob/main/knowledge/status.md |
 
 The Stefan-Zweig-Bibliographie row also links the video https://youtu.be/KG35VGVctJw. Every tool row links Demo öffnen, Repository and Video where one exists. Tools and methods with the maturity Forschungsvorschau or Experiment carry the note that they are not finished. The page links the maturity source only through the repository, which holds the tool's knowledge base.
+
+## Crafter family
+
+Checked on 2026-12-21. All three are public GitHub templates under DigitalHumanitiesCraft. The labels describe the material a team receives. The teiCrafter demo above shows an example of using the editor.
+
+- [teiCrafter](https://github.com/DigitalHumanitiesCraft/teiCrafter/tree/c41ac6e) is an experiment on this page under ADR-016. The editor supports project-specific markup and registers.
+- [slrCrafter](https://github.com/DigitalHumanitiesCraft/slrCrafter/blob/e052c54/knowledge/specification.md) includes a sample editor for coding and comparison. Screening decisions remain with the team.
+- [curationCrafter](https://github.com/DigitalHumanitiesCraft/curationCrafter) documents the concept of checking proposed claims against sources in a knowledge graph. It includes no application.
 
 ## Methods and frameworks
 

@@ -117,6 +117,26 @@ const unfinished = (maturity: string) => maturity === 'preview' || maturity === 
         </div>
       </section>
 
+      <section class="section tinted" id="crafter" aria-labelledby="crafter-title">
+        <div class="wrap">
+          <h2 id="crafter-title" class="section-title">{t.familyTitle}</h2>
+          <p class="section-intro">
+            {t.familyIntro} <a href="#m-pt">Promptotyping</a> {t.familyAdapt}
+          </p>
+          <ul class="offers" role="list">
+            {t.crafters.map((c) => (
+              <li class="method" id={`template-${c.name}`}>
+                <h3>{c.name}<span class="maturity m-preview">{c.status}</span></h3>
+                <p class="solution">{c.text}</p>
+                <p class="entry-links">
+                  <a href={`https://github.com/DigitalHumanitiesCraft/${c.name}`} aria-label={`${t.templateLink} (${c.name})`}>{t.templateLink}</a>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section class="section tinted" id="methoden" aria-labelledby="methoden-title">
         <div class="wrap">
           <h2 id="methoden-title" class="section-title">{t.methodsTitle}</h2>
@@ -277,7 +297,10 @@ const unfinished = (maturity: string) => maturity === 'preview' || maturity === 
     color: var(--purple);
   }
 
-  /* The one sentence that ties the methods to the examples above, by operator decision of 2026-11-05. */
+  #crafter {
+    padding-block-end: 0;
+  }
+
   .section-intro {
     margin-block: calc(var(--space-s) - var(--space-l)) var(--space-l);
     max-inline-size: var(--measure);

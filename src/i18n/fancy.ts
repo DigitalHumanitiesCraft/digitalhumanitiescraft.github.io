@@ -145,7 +145,7 @@ const text = {
       {
         title: 'teiCrafter',
         alt: 'teiCrafter mit einem Brief von Stefan Zweig aus dem Jahr 1901. Links steht der lesbare Brieftext Zeile für Zeile, rechts das Faksimile der Briefseite.',
-        solution: 'Eine Vorlage zum Forken, aus der Sie Ihr eigenes Werkzeug zur Erfassung von TEI-Daten entwickeln. Sie zeigt lesbaren Text statt Tags und prüft beim Speichern gegen das Schema.',
+        solution: 'Öffnen Sie einen Brief und zeichnen Sie eine Textstelle in TEI aus. Der Editor zeigt den Text neben dem Faksimile und prüft die Datei beim Speichern gegen das Schema.',
         licence: 'Code MIT',
       },
       {
@@ -166,6 +166,15 @@ const text = {
         solution: 'Überführt eine Bibliographie aus einem stillgelegten Wiki in Forschungsdaten, in denen jede Angabe auf ihre Quellseite verweist.',
         licence: 'Code MIT, Daten CC BY 4.0',
       },
+    ],
+    familyTitle: 'Die Crafter-Familie',
+    familyIntro: 'Die Crafter sind offene Vorlagen für Forschungssoftware. Die Wissensbasis jeder Vorlage erklärt an Beispielen, welche fachlichen Entscheidungen das erste Team getroffen hat. Mit',
+    familyAdapt: 'erproben Sie gemeinsam mit einem Coding-Agent, was Sie übernehmen können und was Ihre Quellen erfordern.',
+    templateLink: 'Vorlage auf GitHub',
+    crafters: [
+      { name: 'teiCrafter', status: 'Experiment', text: 'Richten Sie einen TEI-Editor für Ihre Edition ein. Legen Sie zum Beispiel fest, wie Ihr Team Ortsnamen auszeichnet und mit einem Register verknüpft.' },
+      { name: 'slrCrafter', status: 'Beispieleditor', text: 'Prüfen Sie, ob sich ein Literaturreview lohnt. Markieren Sie relevante Passagen und vergleichen Sie im Team, welche Texte Ihre Forschungsfrage beantworten.' },
+      { name: 'curationCrafter', status: 'Konzept', text: 'Entwerfen Sie ein Werkzeug zur Kuration eines Wissensgraphen. Die Vorlage beschreibt, wie Sie Aussagen an der Quelle prüfen. Sie enthält noch keine Anwendung.' },
     ],
     methodsTitle: 'Methoden und Frameworks',
     methodsIntro: 'Die Werkzeuge oben entstehen mit diesen Methoden und Workflows.',
@@ -246,7 +255,7 @@ const text = {
       {
         title: 'teiCrafter',
         alt: 'teiCrafter with a letter by Stefan Zweig of 1901. The readable letter text stands line by line on the left, the facsimile of the page on the right.',
-        solution: 'A template to fork and develop into your own tool for capturing TEI data. It shows readable text instead of tags and validates against the schema on saving.',
+        solution: 'Open a letter and mark up a passage in TEI. The editor shows the text beside the facsimile and validates the file against the schema when you save.',
         licence: 'Code MIT',
       },
       {
@@ -267,6 +276,15 @@ const text = {
         solution: 'Moves a bibliography out of a decommissioned wiki into research data in which every statement points to its source page.',
         licence: 'Code MIT, data CC BY 4.0',
       },
+    ],
+    familyTitle: 'The Crafter family',
+    familyIntro: 'The Crafters are open templates for research software. Each template includes a knowledge base with examples that explain the original team’s decisions. Use',
+    familyAdapt: 'to work with a coding agent and test which decisions fit your own material and which need revisiting.',
+    templateLink: 'Template on GitHub',
+    crafters: [
+      { name: 'teiCrafter', status: 'Experiment', text: 'Configure a TEI editor for your edition. Decide how your team will mark up place names and link them to a gazetteer.' },
+      { name: 'slrCrafter', status: 'Sample editor', text: 'Explore whether a literature review is worth pursuing. Mark relevant passages and compare which texts your team considers useful for answering your research question.' },
+      { name: 'curationCrafter', status: 'Concept', text: 'Design a tool for curating a knowledge graph. The template describes how to check proposed claims against a source. It contains documentation only.' },
     ],
     methodsTitle: 'Methods and frameworks',
     methodsIntro: 'The tools above are built with these methods and workflows.',

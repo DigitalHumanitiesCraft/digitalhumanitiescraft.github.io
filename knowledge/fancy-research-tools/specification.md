@@ -6,7 +6,7 @@ project:
 status: draft
 language: en
 created: 2026-10-01
-updated: 2026-11-11
+updated: 2026-12-21
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Opus 5.5)
 method:
@@ -98,8 +98,9 @@ The page runs in this order.
 1. Hero with title, the accent line and lede.
 2. `#angebot`, titled Angebot, with the cards Lernen, Gemeinsam entwickeln and Im Auftrag entwickeln and the block Kosten.
 3. `#werkzeuge`, titled Beispiele zum Ausprobieren, with coOCR/HTR, teiCrafter, CorrespExplorer, SZD OCR/HTR Pipeline and Stefan-Zweig-Bibliographie. Each row carries a screenshot and three levels, the title with the maturity chip, one paragraph ending with the not-finished note where it applies, and the text links Demo öffnen, Repository and Video where one exists, followed by the licence.
-4. `#methoden`, titled Methoden und Frameworks, opened by one sentence saying that the tools above are built with these methods and workflows, with Promptotyping, Grounded Vault, Second Brain Vault and Agentic Edition Pipeline. Each card carries a figure and the same three levels, with the text links Methodenseite, Repository and Video where they exist.
-5. `#kontakt`, titled Ins Gespräch kommen, with the paths Problem oder Idee besprechen and Material schicken, and the e-mail address.
+4. `#crafter` introduces reuse through Promptotyping and links each template to its public repository. Cards identify the development stage and a concrete task for the adopting team.
+5. `#methoden`, titled Methoden und Frameworks, opened by one sentence saying that the tools above are built with these methods and workflows, with Promptotyping, Grounded Vault, Second Brain Vault and Agentic Edition Pipeline. Each card carries a figure and the same three levels, with the text links Methodenseite, Repository and Video where they exist.
+6. `#kontakt`, titled Ins Gespräch kommen, with the paths Problem oder Idee besprechen and Material schicken, and the e-mail address.
 
 ## Decisions
 

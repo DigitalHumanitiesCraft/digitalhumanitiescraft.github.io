@@ -9,7 +9,7 @@ method:
 status: active
 language: en
 created: 2026-10-01
-updated: 2026-11-18
+updated: 2026-12-21
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Opus 5.5)
 template:
@@ -271,3 +271,7 @@ The further open points of the page (rights of the Literaturarchiv Salzburg as a
 - Source: three decisions of the operator of 2026-11-18, passed on by the Research Coordination, and the state report of the same day read against Git
 - Target: this journal, [plan](plan.md#open-points)
 - Result: the facsimiles of letters by Stefan Zweig on the screenshots of teiCrafter and SZD-HTR may be used, so that open point left the plan. The sample images of coOCR/HTR may be used as well, as the tool's repository records in commit 7e71412 of `knowledge/IMPROVEMENTS.md`, so the example stays and that open point left the plan too. Terms of use per image are still not recorded there. The interface plan for CorrespExplorer of 2026-11-10 with its six direction questions is superseded, because the CorrespExplorer session keeps its own plan in that repository's `knowledge/plan.md`. Open was rewritten as the complete list of the state report. All repositories this work touched were level with origin on 2026-11-18.
+
+### 2026-12-21 Crafter family
+
+The offer now distinguishes trying an example from adapting a research template. The approved introduction links to Promptotyping and the cards describe what a new team can reuse. Both languages passed the build, type, keyboard, accessibility and link checks.
