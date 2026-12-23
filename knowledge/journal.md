@@ -6,7 +6,7 @@ project:
 status: active
 language: de
 created: 2026-07-19
-updated: 2026-10-02
+updated: 2026-12-23
 authors: [Christopher Pollin]
 generated-with: Claude Code mit Claude Fable 5
 method:
@@ -154,3 +154,13 @@ Die Grounded-Vault-Instanz `DHCraft/kce-blogpost-vault` (lokal, ohne Remote) tr�
 ### Offen
 
 Eröffnung und Schluss werden zuletzt geschrieben. Für die Abschnitte auf Entwurf-Folien (Das Wissensdokument im Vault, Aufbau des Vaults, Docling, Loop Engineering, AI Watermarking) liegen nur Assertions vor. Die Begriffe ohne gelesene Quelle stehen als Posits in den Kapiteln. Übernahme in `src/content/blog/`, Push und Veröffentlichung bleiben beim Operator.
+
+## 2026-12-23 Toter Link in einer Fußnote
+
+### Ergebnis
+
+In `System1-42.md` zeigte Fußnote 48 auf eine Seite, die OpenAI nicht mehr ausliefert. Sie verweist jetzt auf die OpenAI-Seite „12 Days of OpenAI“, deren Tag 12 die Vorstellung von o3 enthält, und nennt deren Titel. Die Seite „Introducing OpenAI o3 and o4-mini“ vom 16. April 2025 schied aus, weil sie die spätere Veröffentlichung behandelt und nicht zur Datumsangabe der Fußnote passt.
+
+### Offen
+
+In `Asymmetric-Amplifications-Epistemic-Infrastructures.md` führt der Link auf das Repository FemPrompt_SozArb zu einem 404, weil es nicht öffentlich ist. Der Satz bleibt vorerst unverändert, weil er mit der öffentlichen Dokumentation argumentiert und der Beitrag gemeinsam verfasst ist. Sobald die Ergebnisseite der Literaturstudie öffentlich ist, kann der Link dorthin zeigen.

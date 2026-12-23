@@ -243,7 +243,7 @@ Verstehen und Denken sind Eigenschaften, die wir Menschen vorbehalten wollen und
 
 [^47]:  Chollet et al. (2025): ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems, arXiv:2505.11831v1 \[cs.AI\], online verfügbar unter [https://arxiv.org/abs/2505.11831](https://arxiv.org/abs/2505.11831).
 
-[^48]:  OpenAI. “Introducing OpenAI o3”. Dezember 2024. [https://openai.com/index/openai-o3](https://openai.com/index/openai-o3)
+[^48]:  OpenAI. “12 Days of OpenAI”, Day 12, “o3 preview & call for safety researchers”. Dezember 2024. [https://openai.com/12-days/](https://openai.com/12-days/)
 
 [^49]:  Learning to Reason with LLMs. [https://www.youtube.com/live/Gr_eYXdHFis](https://www.youtube.com/live/Gr_eYXdHFis)
 
