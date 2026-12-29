@@ -17,7 +17,7 @@ dublin_core:
   creator: "Christian Steiner"
   publisher: "Digital Humanities Craft"
   subject: ["Applied Generative AI", "LLM", "Digital Humanities", "Middle High German", "POS Tagging", "Benchmarking", "Critical Expert in the Loop"]
-  description: "Benchmark mit Gemini 4, Gemini Helium, GPT-6, Claude 5 und einem lokalen Modell auf 7.531 handgeprüften Wort-Tokens aus mittelhochdeutschen Handschriften: Lehren zu Modellwahl, Lauf-zu-Lauf-Streuung, Kontextlänge, Tagset-Konflikten und Harness-Isolation."
+  description: "Benchmark mit Gemini 4, Helium, GPT-6, Claude 5 und lokalem Modell auf 7.531 mittelhochdeutschen Tokens: Modellwahl, Streuung, Kontext und Isolation."
   type: "Blogpost"
   format: "text/html"
   rights: "CC BY 4.0"
@@ -50,7 +50,7 @@ Als Goldstandard dient das [*Referenzkorpus Mittelhochdeutsch*](https://www.ling
 - **Eingabe:** `1. druhte`, `2. ſi`, `3. an`, `4. ſine`, `5. bruſte` *(„drückte sie an seine Brust“, handschriftlich `anſine`)*
 - **Ausgabe:** `["VRB", "PRO", "PRP", "POS", "NOM"]` *(Vollverb, Pronomen, Präposition, Possessivum, Substantiv)*
 
-Alle Läufe arbeiteten auf denselben acht festen ReM-Texten mit 7.531 auswertbaren Wort-Tokens[^5]. Eine versionierte [YAML-Zuordnungstabelle](https://github.com/DigitalHumanitiesCraft/mhd-pos-tagging-benchmark/blob/main/src/mhd_pos_benchmark/mapping/hits_to_mhdbdb.yaml)[^6] übersetzt alle 73 im ReM vorkommenden HiTS-Tags[^7] deterministisch auf 16 auswertbare MHDBDB-Wortarten[^8]. Jedes LLM erhielt denselben Instruktionstext und musste eine reine JSON-Liste mit exakt einem Tag pro Wort zurückgeben (bei Abweichungen wiederholt der Parser den Aufruf bis zu dreimal).
+Alle Läufe arbeiteten auf denselben acht festen ReM-Texten mit 7.531 auswertbaren Wort-Tokens[^5]. Eine versionierte [YAML-Zuordnungstabelle](https://github.com/DigitalHumanitiesCraft/mhd-pos-tagging-benchmark/blob/main/src/mhd_pos_benchmark/mapping/hits_to_mhdbdb.yaml)[^6] übersetzt 69 der 73 im ReM vorkommenden HiTS-Tags[^7] deterministisch auf 16 auswertbare MHDBDB-Wortarten[^8]. Jedes LLM erhielt denselben Instruktionstext und musste eine reine JSON-Liste mit exakt einem Tag pro Wort zurückgeben (bei Abweichungen unternimmt der Parser bis zu drei Versuche).
 
 <figure style="margin:1.5rem 0;">
 <img src="/excellence/blog/img/mhd-pos-pipeline.svg" alt="Pipeline des MHD-POS-Tagging-Benchmarks von ReM v2.1 CorA-XML über die HiTS-zu-MHDBDB-Zuordnung und Agentic Harnesses bis zur statistischen Auswertung">
