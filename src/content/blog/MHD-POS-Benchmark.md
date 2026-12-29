@@ -132,7 +132,7 @@ Auch beim Volltext-Kontext schrumpft der Effekt mit vollständigen Wortformen de
 
 Ohne den folgenden Nebensatz tippten im 200-Token-Modus sowohl `gemini-4-carbon-low` als auch `claude-fable-5-2` auf Pronomen (`PRO`). Im Volltext sahen beide den ganzen Satz und korrigierten `daz` auf unterordnende Konjunktion (`SCNJ`). Zugleich liefen sechs von acht Konfigurationen im Volltext schneller als mit 200 Wort-Tokens (8 statt 42 Einzelaufrufe).
 
-## Gut ein Drittel der Fehler ist ein Regelstreit
+## Ein Drittel der Fehler ist ein Regelstreit
 
 Im stärksten Volltext-Lauf (`gemini-4-neon-medium`, 92,91 %) weichen 534 von 7.531 Wort-Tokens vom gemappten ReM-Goldstandard ab. Fast die Hälfte dieser Abweichungen entsteht jedoch durch unterschiedliche Tagging-Regeln zwischen ReM und MHDBDB.
 
